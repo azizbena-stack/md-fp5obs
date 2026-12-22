@@ -1,0 +1,436 @@
+{
+  "bodies" : [
+    {
+      "accent" : [
+        1,
+        0.71999999999999997,
+        0.28000000000000003
+      ],
+      "astronaut" : "Ici, aucun vaisseau ne tient longtemps. La sonde Parker est passée à environ 6 millions de km, derrière un bouclier chauffé à près de 1 000 °C.",
+      "axialTilt" : 7.25,
+      "cinemaOrbit" : 0,
+      "cinemaRadius" : 0.90000000000000002,
+      "fact" : "Il contient à lui seul plus de 99,8 % de la masse du système solaire.",
+      "glow" : 0,
+      "gravity" : 27.899999999999999,
+      "id" : "sun",
+      "instrument" : "Filtre solaire obligatoire",
+      "kind" : "Étoile",
+      "moons" : "8 planètes",
+      "name" : "Soleil",
+      "radiusKm" : 695700,
+      "rotation" : "≈ 25 jours à l'équateur",
+      "telescope" : "Jamais sans filtre solaire certifié, placé devant l'instrument. Avec lui, tu peux suivre les taches solaires, qui se déplacent de jour en jour.",
+      "temperature" : "≈ 5 500 °C en surface"
+    },
+    {
+      "accent" : [
+        0.71999999999999997,
+        0.66000000000000003,
+        0.59999999999999998
+      ],
+      "astronaut" : "Le ciel est noir, même en plein jour : il n'y a presque pas d'atmosphère. Le Soleil paraît deux à trois fois plus large que depuis la Terre.",
+      "axialTilt" : 0.029999999999999999,
+      "cinemaOrbit" : 1.7,
+      "cinemaRadius" : 0.13,
+      "fact" : "Son année ne dure que 88 jours terrestres : c'est la planète la plus rapide.",
+      "glow" : 0,
+      "gravity" : 0.38,
+      "id" : "mercury",
+      "instrument" : "Œil nu, puis télescope",
+      "kind" : "Planète rocheuse",
+      "moons" : "0",
+      "name" : "Mercure",
+      "orbit" : {
+        "a" : 0.38709893000000001,
+        "e" : 0.20563069,
+        "i" : 7.0048700000000004,
+        "L" : 252.25084000000001,
+        "node" : 48.331670000000003,
+        "peri" : 77.456450000000004,
+        "period" : 87.968999999999994
+      },
+      "radiusKm" : 2439.6999999999998,
+      "rotation" : "58,6 jours",
+      "telescope" : "Un petit point doré, bas sur l'horizon, juste après le coucher du Soleil ou juste avant son lever. Au télescope, elle montre des phases, comme la Lune. Attends toujours que le Soleil soit sous l'horizon.",
+      "temperature" : "de −180 à 430 °C"
+    },
+    {
+      "accent" : [
+        0.94999999999999996,
+        0.80000000000000004,
+        0.52000000000000002
+      ],
+      "astronaut" : "La pression écrase comme à 900 mètres sous l'océan, sous des nuages d'acide sulfurique. Au sol, les sondes Venera ont tenu deux heures environ, au mieux.",
+      "axialTilt" : 177.36000000000001,
+      "cinemaOrbit" : 2.5,
+      "cinemaRadius" : 0.22,
+      "fact" : "Un jour sur Vénus (rotation) est plus long que son année.",
+      "glow" : 0.45000000000000001,
+      "gravity" : 0.91000000000000003,
+      "id" : "venus",
+      "instrument" : "Œil nu, puis télescope",
+      "kind" : "Planète rocheuse",
+      "moons" : "0",
+      "name" : "Vénus",
+      "orbit" : {
+        "a" : 0.72333199000000004,
+        "e" : 0.0067732299999999999,
+        "i" : 3.3947099999999999,
+        "L" : 181.97972999999999,
+        "node" : 76.680689999999998,
+        "peri" : 131.53298000000001,
+        "period" : 224.70099999999999
+      },
+      "radiusKm" : 6051.8000000000002,
+      "rotation" : "243 jours, à l'envers",
+      "telescope" : "L'astre le plus brillant après le Soleil et la Lune. Un petit télescope montre ses phases, mais jamais son sol, caché par les nuages.",
+      "temperature" : "≈ 465 °C"
+    },
+    {
+      "accent" : [
+        0.35999999999999999,
+        0.66000000000000003,
+        1
+      ],
+      "astronaut" : "Depuis la Station spatiale, à environ 400 km d'altitude, tu verrais seize levers de Soleil par jour et une fine ligne bleue : toute notre atmosphère.",
+      "axialTilt" : 23.440000000000001,
+      "cinemaOrbit" : 3.4500000000000002,
+      "cinemaRadius" : 0.23999999999999999,
+      "fact" : "Le seul monde connu qui abrite la vie. Sa surface est couverte à 71 % d'eau.",
+      "glow" : 0.75,
+      "gravity" : 1,
+      "id" : "earth",
+      "instrument" : "Lève les yeux de ton écran",
+      "kind" : "Planète rocheuse",
+      "moons" : "1",
+      "name" : "Terre",
+      "orbit" : {
+        "a" : 1.00000011,
+        "e" : 0.016710220000000001,
+        "i" : 5.0000000000000002e-05,
+        "L" : 100.46435,
+        "node" : -11.26064,
+        "peri" : 102.94719000000001,
+        "period" : 365.25599999999997
+      },
+      "radiusKm" : 6371,
+      "rotation" : "23 h 56 min",
+      "telescope" : "Vue depuis la Lune, la Terre paraît presque quatre fois plus large que la Lune dans notre ciel. Et elle a des phases, elle aussi.",
+      "temperature" : "≈ 15 °C en moyenne"
+    },
+    {
+      "accent" : [
+        0.80000000000000004,
+        0.80000000000000004,
+        0.81999999999999995
+      ],
+      "astronaut" : "Douze astronautes y ont marché entre 1969 et 1972. Pas d'air, pas de bruit, et des traces de pas qui peuvent durer des millions d'années.",
+      "axialTilt" : 6.6799999999999997,
+      "cinemaOrbit" : 0.38,
+      "cinemaRadius" : 0.065000000000000002,
+      "fact" : "Elle nous montre toujours la même face et s'éloigne d'environ 3,8 cm par an.",
+      "glow" : 0,
+      "gravity" : 0.16500000000000001,
+      "id" : "moon",
+      "instrument" : "Jumelles",
+      "kind" : "Satellite de la Terre",
+      "moons" : "0",
+      "name" : "Lune",
+      "orbit" : {
+        "a" : 0.0025695499999999999,
+        "e" : 0.054899999999999997,
+        "i" : 5.1449999999999996,
+        "L" : 218.31999999999999,
+        "node" : 125.08,
+        "peri" : 83.349999999999994,
+        "period" : 27.321660999999999
+      },
+      "radiusKm" : 1737.4000000000001,
+      "rotation" : "27,3 jours",
+      "telescope" : "De simples jumelles montrent les cratères. Regarde le long de la limite entre jour et nuit : les ombres y révèlent le relief, bien mieux qu'à la pleine lune.",
+      "temperature" : "de −170 à 120 °C"
+    },
+    {
+      "accent" : [
+        0.93000000000000005,
+        0.44,
+        0.26000000000000001
+      ],
+      "astronaut" : "Le ciel est couleur caramel et le coucher de Soleil est bleu. Il fait très froid et l'air, presque tout en gaz carbonique, est irrespirable : combinaison obligatoire.",
+      "axialTilt" : 25.190000000000001,
+      "cinemaOrbit" : 4.5999999999999996,
+      "cinemaRadius" : 0.17000000000000001,
+      "fact" : "Son volcan Olympus Mons culmine à environ 22 km, le plus haut sommet planétaire connu.",
+      "glow" : 0.25,
+      "gravity" : 0.38,
+      "id" : "mars",
+      "instrument" : "Œil nu, puis télescope",
+      "kind" : "Planète rocheuse",
+      "moons" : "2",
+      "name" : "Mars",
+      "orbit" : {
+        "a" : 1.52366231,
+        "e" : 0.093412330000000002,
+        "i" : 1.8506100000000001,
+        "L" : 355.45332000000002,
+        "node" : 49.578539999999997,
+        "peri" : 336.04084,
+        "period" : 686.98000000000002
+      },
+      "radiusKm" : 3389.5,
+      "rotation" : "24 h 37 min",
+      "telescope" : "Un point orangé à l'œil nu. Autour de l'opposition, tous les 26 mois environ, un télescope montre une calotte polaire et des zones sombres.",
+      "temperature" : "≈ −63 °C en moyenne"
+    },
+    {
+      "accent" : [
+        0.90000000000000002,
+        0.69999999999999996,
+        0.5
+      ],
+      "astronaut" : "Aucun sol où se poser : tu t'enfoncerais dans des nuages de plus en plus denses et chauds. Ses ceintures de radiations seraient mortelles sans une protection énorme.",
+      "axialTilt" : 3.1299999999999999,
+      "cinemaOrbit" : 6.9000000000000004,
+      "cinemaRadius" : 0.75,
+      "fact" : "Sa Grande Tache rouge est une tempête plus large que la Terre.",
+      "glow" : 0.25,
+      "gravity" : 2.5299999999999998,
+      "id" : "jupiter",
+      "instrument" : "Jumelles",
+      "kind" : "Géante gazeuse",
+      "moons" : "plus de 90",
+      "name" : "Jupiter",
+      "orbit" : {
+        "a" : 5.2033630100000003,
+        "e" : 0.048392659999999997,
+        "i" : 1.3052999999999999,
+        "L" : 34.404380000000003,
+        "node" : 100.55615,
+        "peri" : 14.75385,
+        "period" : 4332.5889999999999
+      },
+      "radiusKm" : 69911,
+      "rotation" : "9 h 56 min",
+      "telescope" : "Des jumelles bien stables montrent ses quatre grandes lunes, découvertes par Galilée en 1610. Un petit télescope montre ses bandes de nuages.",
+      "temperature" : "≈ −110 °C"
+    },
+    {
+      "accent" : [
+        0.93000000000000005,
+        0.81999999999999995,
+        0.57999999999999996
+      ],
+      "astronaut" : "Les anneaux sont faits de morceaux de glace, du grain de poussière au bloc gros comme une maison. De près, tu verrais une nuée de glaçons en orbite.",
+      "axialTilt" : 26.73,
+      "cinemaOrbit" : 10.199999999999999,
+      "cinemaRadius" : 0.62,
+      "fact" : "Ses anneaux s'étendent sur des centaines de milliers de km mais sont épais de quelques dizaines de mètres.",
+      "glow" : 0.25,
+      "gravity" : 1.0600000000000001,
+      "id" : "saturn",
+      "instrument" : "Petit télescope",
+      "kind" : "Géante gazeuse",
+      "moons" : "plus de 140",
+      "name" : "Saturne",
+      "orbit" : {
+        "a" : 9.5370703199999998,
+        "e" : 0.0541506,
+        "i" : 2.4844599999999999,
+        "L" : 49.944319999999998,
+        "node" : 113.71504,
+        "peri" : 92.431939999999997,
+        "period" : 10759.219999999999
+      },
+      "radiusKm" : 58232,
+      "rotation" : "10 h 34 min",
+      "telescope" : "Dès 25 à 30 fois de grossissement, un petit télescope montre les anneaux. Un instrument moyen montre la division de Cassini et la lune Titan.",
+      "temperature" : "≈ −140 °C"
+    },
+    {
+      "accent" : [
+        0.57999999999999996,
+        0.88,
+        0.92000000000000004
+      ],
+      "astronaut" : "Une seule sonde est venue ici : Voyager 2, en 1986. Chaque pôle connaît environ 42 ans de jour, puis 42 ans de nuit.",
+      "axialTilt" : 97.769999999999996,
+      "cinemaOrbit" : 13,
+      "cinemaRadius" : 0.40000000000000002,
+      "fact" : "Elle tourne couchée sur le côté, sans doute après un choc géant.",
+      "glow" : 0.40000000000000002,
+      "gravity" : 0.90000000000000002,
+      "id" : "uranus",
+      "instrument" : "Jumelles et une carte du ciel",
+      "kind" : "Géante de glace",
+      "moons" : "plus de 25",
+      "name" : "Uranus",
+      "orbit" : {
+        "a" : 19.191263930000002,
+        "e" : 0.047167710000000002,
+        "i" : 0.76985999999999999,
+        "L" : 313.23218000000003,
+        "node" : 74.229879999999994,
+        "peri" : 170.96423999999999,
+        "period" : 30685.400000000001
+      },
+      "radiusKm" : 25362,
+      "rotation" : "17 h 14 min, à l'envers",
+      "telescope" : "À la limite de l'œil nu sous un ciel très noir. Des jumelles montrent un point ; un télescope, un minuscule disque bleu-vert.",
+      "temperature" : "≈ −195 °C"
+    },
+    {
+      "accent" : [
+        0.32000000000000001,
+        0.5,
+        1
+      ],
+      "astronaut" : "Le Soleil n'est plus qu'une étoile éblouissante, environ 900 fois moins lumineuse que depuis la Terre. Voyager 2 est passée en 1989, et aucune sonde depuis.",
+      "axialTilt" : 28.32,
+      "cinemaOrbit" : 15.199999999999999,
+      "cinemaRadius" : 0.38,
+      "fact" : "Ses vents dépassent 2 000 km/h, les plus rapides du système solaire.",
+      "glow" : 0.45000000000000001,
+      "gravity" : 1.1399999999999999,
+      "id" : "neptune",
+      "instrument" : "Télescope et une carte du ciel",
+      "kind" : "Géante de glace",
+      "moons" : "plus de 14",
+      "name" : "Neptune",
+      "orbit" : {
+        "a" : 30.068963480000001,
+        "e" : 0.0085858700000000007,
+        "i" : 1.7691699999999999,
+        "L" : 304.88002999999998,
+        "node" : 131.72169,
+        "peri" : 44.971350000000001,
+        "period" : 60189
+      },
+      "radiusKm" : 24622,
+      "rotation" : "16 h 6 min",
+      "telescope" : "Invisible à l'œil nu. Sa position a été prédite par le calcul avant sa découverte, en 1846. Au télescope, c'est un petit point bleu.",
+      "temperature" : "≈ −200 °C"
+    }
+  ],
+  "cities" : [
+    {
+      "id" : "paris",
+      "lat" : 48.856999999999999,
+      "lon" : 2.3519999999999999,
+      "name" : "Paris",
+      "tz" : "Europe/Paris"
+    },
+    {
+      "id" : "montpellier",
+      "lat" : 43.610999999999997,
+      "lon" : 3.8769999999999998,
+      "name" : "Montpellier",
+      "tz" : "Europe/Paris"
+    },
+    {
+      "id" : "bruxelles",
+      "lat" : 50.850000000000001,
+      "lon" : 4.3520000000000003,
+      "name" : "Bruxelles",
+      "tz" : "Europe/Brussels"
+    },
+    {
+      "id" : "geneve",
+      "lat" : 46.204000000000001,
+      "lon" : 6.1429999999999998,
+      "name" : "Genève",
+      "tz" : "Europe/Zurich"
+    },
+    {
+      "id" : "londres",
+      "lat" : 51.506999999999998,
+      "lon" : -0.128,
+      "name" : "London",
+      "tz" : "Europe/London"
+    },
+    {
+      "id" : "madrid",
+      "lat" : 40.417000000000002,
+      "lon" : -3.7040000000000002,
+      "name" : "Madrid",
+      "tz" : "Europe/Madrid"
+    },
+    {
+      "id" : "seville",
+      "lat" : 37.389000000000003,
+      "lon" : -5.984,
+      "name" : "Sevilla",
+      "tz" : "Europe/Madrid"
+    },
+    {
+      "id" : "casablanca",
+      "lat" : 33.573,
+      "lon" : -7.5899999999999999,
+      "name" : "Casablanca",
+      "tz" : "Africa/Casablanca"
+    },
+    {
+      "id" : "alger",
+      "lat" : 36.753999999999998,
+      "lon" : 3.0590000000000002,
+      "name" : "Alger",
+      "tz" : "Africa/Algiers"
+    },
+    {
+      "id" : "tunis",
+      "lat" : 36.805999999999997,
+      "lon" : 10.182,
+      "name" : "Tunis",
+      "tz" : "Africa/Tunis"
+    },
+    {
+      "id" : "montreal",
+      "lat" : 45.502000000000002,
+      "lon" : -73.566999999999993,
+      "name" : "Montréal",
+      "tz" : "America/Toronto"
+    },
+    {
+      "id" : "newyork",
+      "lat" : 40.713000000000001,
+      "lon" : -74.006,
+      "name" : "New York",
+      "tz" : "America/New_York"
+    },
+    {
+      "id" : "losangeles",
+      "lat" : 34.052,
+      "lon" : -118.244,
+      "name" : "Los Angeles",
+      "tz" : "America/Los_Angeles"
+    },
+    {
+      "id" : "mexico",
+      "lat" : 19.433,
+      "lon" : -99.132999999999996,
+      "name" : "Ciudad de México",
+      "tz" : "America/Mexico_City"
+    },
+    {
+      "id" : "bogota",
+      "lat" : 4.7110000000000003,
+      "lon" : -74.072000000000003,
+      "name" : "Bogotá",
+      "tz" : "America/Bogota"
+    },
+    {
+      "id" : "buenosaires",
+      "lat" : -34.603999999999999,
+      "lon" : -58.381999999999998,
+      "name" : "Buenos Aires",
+      "tz" : "America/Argentina/Buenos_Aires"
+    },
+    {
+      "id" : "sydney",
+      "lat" : -33.869,
+      "lon" : 151.209,
+      "name" : "Sydney",
+      "tz" : "Australia/Sydney"
+    }
+  ]
+}
