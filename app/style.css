@@ -1,0 +1,92 @@
+:root { color-scheme: dark; --bord: max(14px, env(safe-area-inset-left)); --discret: rgba(255,255,255,.68); }
+* { box-sizing: border-box; margin: 0; }
+[hidden] { display: none !important; }
+html, body { height: 100%; overflow: hidden; background: #000; color: #fff; font: 15px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-tap-highlight-color: transparent; }
+button, select, input { font: inherit; color: inherit; }
+button { background: none; border: 0; min-width: 44px; min-height: 44px; cursor: pointer; border-radius: 22px; }
+button:disabled { opacity: .3; cursor: default; }
+:focus-visible { outline: 2px solid #7db7ff; outline-offset: 2px; }
+svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; vertical-align: middle; }
+.plein { fill: currentColor; }
+#toile { position: fixed; inset: 0; width: 100%; height: 100%; touch-action: none; outline: 0; }
+#ecran { position: fixed; inset: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; max-width: 620px; margin: auto; pointer-events: none;
+  padding: calc(8px + env(safe-area-inset-top)) var(--bord) calc(10px + env(safe-area-inset-bottom)); }
+#ecran button, #ecran section { pointer-events: auto; }
+header { display: flex; justify-content: space-between; gap: 8px; text-shadow: 0 0 6px #000; }
+h1 { font-size: 17px; }
+#date { font-size: 12px; color: var(--discret); font-variant-numeric: tabular-nums; }
+nav { display: flex; gap: 6px; }
+.rond { width: 44px; height: 44px; display: grid; place-items: center; background: rgba(40,42,52,.62); backdrop-filter: blur(18px); }
+.rond[aria-pressed=true] { background: rgba(255,255,255,.9); color: #000; }
+main { display: flex; flex-direction: column; gap: 12px; min-height: 0; }
+.verre { background: rgba(28,30,40,.72); backdrop-filter: blur(22px); border-radius: 20px; padding: 14px; overflow-y: auto; }
+#commandes { padding: 10px; display: grid; gap: 10px; flex-shrink: 0; }
+#astres { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; }
+#astres button { flex: none; padding: 0 12px; background: rgba(255,255,255,.08); display: flex; align-items: center; gap: 6px; }
+#astres button[aria-pressed=true] { background: rgba(255,255,255,.24); font-weight: 700; }
+#astres i { width: 12px; height: 12px; border-radius: 50%; }
+#astres .depart { background: #fff; color: #000; font-weight: 700; }
+#astres .depart svg { width: 14px; height: 14px; }
+.ligne { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.choix { display: flex; background: rgba(255,255,255,.1); border-radius: 12px; padding: 2px; }
+.choix button { flex: 1 0 auto; padding: 0 14px; min-height: 40px; border-radius: 10px; font-size: 13px; }
+.choix button[aria-pressed=true] { background: rgba(255,255,255,.26); font-weight: 600; }
+.temps { display: flex; }
+#pause { width: 88px; font-size: 11px; line-height: 1.2; font-variant-numeric: tabular-nums; }
+#pause svg { width: 14px; height: 14px; display: block; margin: 0 auto 2px; }
+.tete { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+h2 { font-size: 22px; line-height: 1.2; }
+.sous { font-size: 12px; }
+.faits { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 12px; margin: 10px 0; }
+.faits dt { font-size: 11px; color: var(--discret); }
+.faits dd { margin: 0; font-size: 13px; font-weight: 500; }
+.faits .large { grid-column: 1 / -1; }
+#fiche > p { font-size: 13px; color: rgba(255,255,255,.88); }
+#visite { max-height: 56vh; }
+#visite .choix { margin: 8px 0 10px; }
+#visite > p { padding-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,.15); }
+#visite select { max-width: 130px; }
+#visite .gros svg { width: 34px; height: 34px; }
+.poids { display: flex; align-items: center; gap: 4px; }
+.poids button { background: rgba(255,255,255,.12); font-size: 20px; min-width: 40px; min-height: 40px; }
+select { background: rgba(255,255,255,.12); border: 0; border-radius: 12px; min-height: 44px; padding: 0 10px; }
+option { background: #1c1e28; }
+/* Oculaire (centré sur l'astre, à 34 % de la hauteur) et visière */
+#regard, #regard canvas { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+#regard:not([class]), #regard:not(.astronaut) canvas { display: none; }
+#regard::before { content: ""; position: fixed; }
+#regard.telescope::before { --d: min(96vw, 60vh); width: var(--d); height: var(--d); left: 50%; top: 34vh; transform: translate(-50%, -50%); border-radius: 50%; border: 2px solid rgba(255,255,255,.25); box-shadow: 0 0 0 200vmax #000; animation: net 1.1s .4s ease-in-out backwards; }
+#regard.astronaut::before { inset: 0; background: radial-gradient(ellipse 72% 66% at 50% 45%, transparent 74%, rgba(0,0,0,.92) 100%); }
+@keyframes net { from { backdrop-filter: blur(24px); } to { backdrop-filter: blur(0); } }
+/* Fenêtres */
+dialog { width: min(640px, 100vw); max-width: none; max-height: none; height: min(100dvh, 860px); margin: auto; border: 0; padding: 0; background: #12131a; color: #fff; border-radius: 20px; }
+dialog[open] { display: flex; flex-direction: column; }
+dialog::backdrop { background: rgba(0,0,0,.6); }
+@media (max-width: 640px) { dialog { height: 100dvh; border-radius: 0; } }
+#options { height: fit-content; border-radius: 20px; width: min(420px, 94vw); }
+dialog > .tete { padding: calc(10px + env(safe-area-inset-top)) 16px 10px 20px; border-bottom: 1px solid rgba(255,255,255,.1); }
+dialog > .tete h2 { font-size: 18px; }
+.corps { overflow-y: auto; padding: 16px 20px calc(24px + env(safe-area-inset-bottom)); }
+.corps h3 { font-size: 14px; color: var(--discret); margin: 22px 0 6px; }
+.corps p.texte { margin: 8px 0; color: rgba(255,255,255,.86); font-size: 14px; }
+.corps .texte + h3, #conditions h3 { color: #fff; font-size: 16px; }
+.note { font-size: 13px; color: var(--discret); }
+.pied { padding: 14px 20px calc(14px + env(safe-area-inset-bottom)); border-top: 1px solid rgba(255,255,255,.12); display: grid; gap: 12px; }
+.case { display: flex; gap: 12px; align-items: center; min-height: 44px; }
+.case input { width: 24px; height: 24px; flex: none; accent-color: #4c9bff; }
+.primaire { background: #2f7de1; font-weight: 700; min-height: 48px; padding: 0 18px; border-radius: 14px; }
+.reglage { display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 52px; border-bottom: 1px solid rgba(255,255,255,.08); }
+.reglage button { background: rgba(255,255,255,.12); padding: 0 14px; border-radius: 12px; }
+.evenement { display: grid; grid-template-columns: 12px 1fr 44px; gap: 12px; padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,.08); }
+.evenement > i { width: 12px; height: 12px; border-radius: 50%; margin-top: 5px; }
+.evenement b { display: block; }
+.evenement span { display: block; font-size: 13px; color: var(--discret); }
+.evenement .quand { color: #fff; font-variant-numeric: tabular-nums; }
+.evenement .compte { color: #ffa63d; }
+.evenement .oui { color: #62d67f; }
+.lunejour { display: flex; gap: 16px; align-items: center; }
+.lunejour svg { width: 64px; height: 64px; stroke: none; }
+.lunejour b { font-size: 19px; display: block; }
+#attente { position: fixed; inset: 0; display: grid; place-items: center; background: #000; font-size: 22px; font-weight: 700; letter-spacing: .04em; text-align: center; padding: 24px; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+@media (max-height: 520px) { #ecran { max-width: none; } main { max-width: 620px; } }

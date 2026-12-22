@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<title>Solaris</title>
+<link rel="icon" href="icone-192.png">
+<link rel="apple-touch-icon" href="icone-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{ "imports": { "three": "./vendor/three.module.js" } }</script>
+</head>
+<body>
+<canvas id="toile" role="img" tabindex="-1"></canvas>
+<div id="regard" aria-hidden="true"><canvas></canvas></div>
+<div id="ecran">
+  <header>
+    <div><h1>Solaris</h1><p id="date"></p></div>
+    <nav>
+      <button class="rond" data-action="ensemble" data-label="Vue d'ensemble"><svg><use href="#i-viseur"/></svg></button>
+      <button class="rond" data-action="orbites" data-label="Orbites" aria-pressed="true"><svg><use href="#i-orbite"/></svg></button>
+      <button class="rond" data-action="ciel" data-label="Calendrier du ciel"><svg><use href="#i-lune"/></svg></button>
+      <button class="rond" data-action="options" data-label="Plus d'options"><svg><use href="#i-points"/></svg></button>
+    </nav>
+  </header>
+  <main>
+    <section id="fiche" class="verre" hidden></section>
+    <section id="visite" class="verre" hidden></section>
+    <section id="commandes" class="verre">
+      <div id="astres"></div>
+      <div class="ligne">
+        <div class="choix" id="echelle" role="group" data-label="Échelle"></div>
+        <div class="temps">
+          <button data-action="ralentir" data-label="Ralentir le temps"><svg><use href="#i-arriere"/></svg></button>
+          <button id="pause" data-action="pause"></button>
+          <button data-action="accelerer" data-label="Accélérer le temps"><svg><use href="#i-avant"/></svg></button>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+<dialog id="ciel"></dialog>
+<dialog id="options"></dialog>
+<dialog id="conditions"></dialog>
+<p id="attente" role="status">Solaris</p>
+<svg width="0" height="0" aria-hidden="true">
+  <symbol id="i-viseur" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="1.5"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></symbol>
+  <symbol id="i-orbite" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" stroke-dasharray="4 3"/></symbol>
+  <symbol id="i-lune" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5zM17 3v4M15 5h4"/></symbol>
+  <symbol id="i-points" viewBox="0 0 24 24"><path stroke-width="3.5" d="M5 12h.01M12 12h.01M19 12h.01"/></symbol>
+  <symbol id="i-arriere" viewBox="0 0 24 24"><path class="plein" d="M12 6v12l-9-6zM21 6v12l-9-6z"/></symbol>
+  <symbol id="i-avant" viewBox="0 0 24 24"><path class="plein" d="M12 6v12l9-6zM3 6v12l9-6z"/></symbol>
+  <symbol id="i-prec" viewBox="0 0 24 24"><path class="plein" d="M19 5v14L8 12z"/><path d="M6 5v14"/></symbol>
+  <symbol id="i-suiv" viewBox="0 0 24 24"><path class="plein" d="M5 5v14l11-7z"/><path d="M18 5v14"/></symbol>
+  <symbol id="i-lire" viewBox="0 0 24 24"><path class="plein" d="M7 4v16l13-8z"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path stroke-width="4" d="M8 5v14M16 5v14"/></symbol>
+  <symbol id="i-croix" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-3d" viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9zM4 7.5l8 4.5 8-4.5M12 12v9"/></symbol>
+</svg>
+<script type="module" src="app.js"></script>
+</body>
+</html>
