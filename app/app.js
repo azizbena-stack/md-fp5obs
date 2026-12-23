@@ -1,4 +1,4 @@
-// Interface de Solaris pour Android et PC. Les textes sont en français dans le code : ce sont les clés de traduction.
+// Interface de L'Univers pour Android et PC. Les textes sont en français dans le code : ce sont les clés de traduction.
 import { charger, astres, parId, villes, UA_KM, observation, evenements, aspectLune, jours } from './moteur.js';
 import { creerScene, etat, dateAffichee, VITESSES } from './scene.js';
 
@@ -25,6 +25,7 @@ const faits = lignes => `<dl class="faits">${lignes.map(([a, b, c]) => `<div cla
 
 document.documentElement.lang = langue;
 for (const e of document.querySelectorAll('[data-label]')) { e.setAttribute('aria-label', t(e.dataset.label)); if (e.tagName === 'BUTTON') e.title = t(e.dataset.label); }
+document.title = $('h1').textContent = t("L'Univers en 3D");
 $('#toile').setAttribute('aria-label', t('Système solaire en 3D'));
 
 // MARK: Fiche, liste et commandes
@@ -249,7 +250,7 @@ function ciel() {
     <h3>${sur(t('À ne pas manquer'))}</h3>${forts.map(e => ligne(e, true)).join('')}
     <div class="reglage"><label for="ville">${sur(t('Ville'))}</label><select id="ville">${villes.map(v => `<option value="${v.id}" ${v === ville ? 'selected' : ''}>${sur(v.name)}</option>`).join('')}</select></div>
     ${natif ? `<label class="reglage case">${sur(t('Rappels la veille'))}<input type="checkbox" id="rappels" ${rappels ? 'checked' : ''}></label>` : ''}
-    ${refus ? `<p class="note">${sur(t('Les notifications sont désactivées pour Solaris dans Réglages.'))}</p>` : ''}
+    ${refus ? `<p class="note">${sur(t("Les notifications sont désactivées pour L'Univers dans Réglages."))}</p>` : ''}
     <p class="note">${sur(t("La ville sert à savoir si une éclipse y est visible. Ta position n'est jamais demandée. Heures affichées : celles de l'appareil."))}</p>
     <h3>${sur(t('Tout le programme'))}</h3>
     <select id="filtre" aria-label="${sur(t('Filtre'))}">${Object.entries(FILTRES).map(([v, n]) => `<option value="${v}">${sur(t(n))}</option>`).join('')}</select><div id="programme"></div></div>`);
