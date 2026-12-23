@@ -1,10 +1,10 @@
-# Solaris – Condiciones de uso y privacidad
+# El Universo en 3D – Condiciones de uso y privacidad
 
 Versión 2 del 22 de diciembre de 2026. Editor: Apps pour tous. Contacto: appspourtous.chloe@gmail.com.
 
 ## 1. Objeto
 
-Solaris es una aplicación gratuita para descubrir el sistema solar en 3D, con un calendario del cielo (fases de la Luna, eclipses, planetas, estrellas fugaces). Estas condiciones se aplican a toda persona que la use. Hay que aceptarlas para abrir la aplicación.
+El Universo en 3D es una aplicación gratuita para descubrir el sistema solar en 3D, con un calendario del cielo (fases de la Luna, eclipses, planetas, estrellas fugaces). Estas condiciones se aplican a toda persona que la use. Hay que aceptarlas para abrir la aplicación.
 
 ## 2. Servicio
 

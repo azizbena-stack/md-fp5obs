@@ -1,10 +1,10 @@
-# Solaris – Terms of use and privacy
+# The Universe in 3D – Terms of use and privacy
 
 Version 2, 22 December 2026. Publisher: Apps pour tous. Contact: appspourtous.chloe@gmail.com.
 
 ## 1. Purpose
 
-Solaris is a free app for discovering the solar system in 3D, with a sky calendar (Moon phases, eclipses, planets, meteor showers). These terms apply to everyone who uses it. You must accept them to open the app.
+The Universe in 3D is a free app for discovering the solar system in 3D, with a sky calendar (Moon phases, eclipses, planets, meteor showers). These terms apply to everyone who uses it. You must accept them to open the app.
 
 ## 2. Service
 
